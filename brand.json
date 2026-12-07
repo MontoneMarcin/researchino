@@ -1,0 +1,12 @@
+{
+ "_comment": "Who the decks come from. Preset to researchino with the shadcn/ui zinc palette (near-black primary, Inter). Change name, accent or logo here; nothing else in the kit names an organisation. To serve several brands from one install, point the KIT_BRAND environment variable at another file like this one.",
+ "name": "researchino",
+ "logo": null,
+ "_logo": "Path to a logo for the dark header and the accent-coloured footer, relative to this file, e.g. brand/logo-white.svg (SVG or PNG, white or light). null = your name is set in type.",
+ "accent": "#18181B",
+ "footer_tagline": "",
+ "full_label": "eCommerce Opportunity Analysis",
+ "snapshot_label": "eCommerce Opportunity Snapshot",
+ "font_family": "Inter",
+ "font_url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+}

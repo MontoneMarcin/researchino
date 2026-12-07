@@ -1,0 +1,10 @@
+{
+ "_comment": "Your regression set. Empty until you add companies you have researched and whose result you trust. See README.md in this folder. Each entry: name, url, kind (full or snapshot), baseline (path to the trusted deck, kept in tests/regression/baselines/), and must_find - findings a competent run has to surface, each with a regular expression matched against the new deck's text.",
+ "_entry_format": {
+  "name": "<Company>", "url": "https://...", "kind": "full",
+  "baseline": "tests/regression/baselines/<Company>_eCommerce_Opportunity_Analysis.html",
+  "notes": "<what makes this company a useful test, e.g. the site rejects headless browsers>",
+  "must_find": [{"finding": "<one sentence>", "pattern": "<regex>"}]
+ },
+ "companies": []
+}

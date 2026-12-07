@@ -1,0 +1,30 @@
+{
+ "company": "Nordwerk",
+ "url": "http://127.0.0.1:8765/index.html",
+ "kind": "full",
+ "research_date": "2026-12-07",
+ "researcher": "kit self-test",
+ "_note": "FICTIONAL. Nordwerk and Aquatec do not exist. Sources are placeholders; the measurements are real, taken by tests/selftest.sh against the three pages in site/.",
+ "names": [],
+ "sources": {
+  "s1": {"url": "https://example.com/nordwerk/annual-report-2025", "title": "Nordwerk Annual Report 2025 (fictional)", "publisher": "Nordwerk", "accessed": "2026-12-07", "note": "placeholder"},
+  "s2": {"url": "https://example.com/aquatec/results-2025", "title": "Aquatec full-year results 2025 (fictional)", "publisher": "Aquatec", "accessed": "2026-12-07", "note": "placeholder"},
+  "s3": {"url": "https://example.com/market/water-technology-2026", "title": "European water technology market 2026 (fictional)", "publisher": "Example Research", "accessed": "2026-12-07", "note": "placeholder"}
+ },
+ "measurements": [],
+ "probes": [],
+ "fingerprints": [],
+ "facts": {
+  "rev_2025": {"text": "EUR 412 million", "value": 412, "kind": "source", "source": "s1", "claim": "Nordwerk group revenue, business year 2025", "headline": true, "rechecked": true},
+  "rev_2024": {"text": "EUR 389 million", "value": 389, "kind": "source", "source": "s1", "claim": "Nordwerk group revenue, business year 2024", "headline": false, "rechecked": false},
+  "rev_growth": {"text": "5.9 percent", "kind": "derived", "from": ["rev_2025", "rev_2024"], "calc": "412 / 389 - 1", "claim": "Revenue growth 2024 to 2025", "headline": false, "rechecked": false},
+  "aquatec_rev": {"text": "EUR 1.2 billion", "value": 1200, "kind": "source", "source": "s2", "claim": "Aquatec revenue 2025", "headline": false, "rechecked": false},
+  "countries": {"text": "14", "value": 14, "kind": "source", "source": "s1", "claim": "Countries with a Nordwerk service organisation", "headline": true, "rechecked": true},
+  "employees": {"text": "2,300", "kind": "source", "source": "s1", "claim": "Nordwerk employees at year end 2025", "headline": false, "rechecked": false},
+  "market_size": {"text": "EUR 38 billion", "kind": "source", "source": "s3", "claim": "European water technology market, 2026", "headline": false, "rechecked": false},
+  "service_share": {"text": "31 percent", "value": 31, "kind": "source", "source": "s1", "claim": "Share of revenue from service and parts", "headline": false, "rechecked": false},
+  "equipment_share": {"text": "69 percent", "value": 69, "kind": "derived", "from": ["service_share"], "calc": "100 minus service share", "claim": "Share of revenue from new equipment", "headline": false, "rechecked": false},
+  "list_price": {"text": "EUR 1,240.00", "kind": "observation", "observed": {"url": "http://127.0.0.1:8765/shop.html", "how": "rendered page, anonymous visitor, price visible in body text", "at": "2026-12-07"}, "claim": "A list price is visible on the parts shop without signing in", "headline": true, "rechecked": true},
+  "shop_weight": {"text": "3.00 MB", "kind": "measurement", "measurement": "m8", "field": "weight", "claim": "Parts shop page weight, desktop", "headline": true, "rechecked": true}
+ }
+}

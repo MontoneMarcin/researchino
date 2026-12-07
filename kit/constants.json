@@ -1,0 +1,31 @@
+{
+ "_comment": "House thresholds and the fixed phrases the evidence check lets through. Change thresholds here, not in a deck.",
+ "thresholds": {
+  "cls":    {"good_max": 0.10, "bad_min": 0.25},
+  "weight": {"good_max": 2.5,  "bad_min": 5.0,  "_unit": "MB transferred"},
+  "ttfb":   {"good_max": 800,  "bad_min": 1800, "_unit": "ms"},
+  "lcp":    {"good_max": 2.5,  "bad_min": 4.0,  "_unit": "s"},
+  "axe":    {"good_max": 1,    "bad_min": 5,    "_unit": "distinct failing rules"}
+ },
+ "allowed_phrases": [
+  "Directive (EU) 2019/882",
+  "28 June 2025",
+  "axe-core 4.10.2",
+  "axe-core 4.10",
+  "0.10",
+  "0.25",
+  "390 px",
+  "1,440 px",
+  "24/7",
+  "1–2 quarters",
+  "2–4 quarters",
+  "WCAG 2.1",
+  "WCAG 2.2"
+ ],
+ "forbidden_phrases": [
+  "Lighthouse score",
+  "PageSpeed score",
+  "PageSpeed Insights score"
+ ],
+ "word_range": {"full": [2800, 5500], "snapshot": [800, 1500]}
+}
