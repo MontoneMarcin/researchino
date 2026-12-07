@@ -5,6 +5,9 @@ HTML report under your organisation's name: the full **eCommerce Opportunity Ana
 **Opportunity Snapshot**. It carries no past decks and needs none: anyone can hand it a brief, and
 no figure reaches a prospect without a trail behind it.
 
+**New here? Follow [GETTING_STARTED.md](GETTING_STARTED.md): install, test, and build a first deck,
+step by step.**
+
 ## Setup (once per machine)
 
     git clone https://github.com/MontoneMarcin/reserachino.git && cd reserachino
