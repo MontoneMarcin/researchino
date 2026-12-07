@@ -12,7 +12,7 @@ step by step.**
 
 ## Setup (once per machine)
 
-    git clone https://github.com/MontoneMarcin/reserachino.git && cd reserachino
+    git clone https://github.com/MontoneMarcin/researchino.git && cd researchino
     ./setup.sh
 
 Needs Python 3.9+ and Claude Code. `setup.sh` creates `.venv/`, installs Playwright with Chromium
